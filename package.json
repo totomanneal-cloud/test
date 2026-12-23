@@ -1,0 +1,8 @@
+{
+  "name": "gd-relay",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "@mercuryworkshop/wisp-js": "^0.4.0" },
+  "engines": { "node": ">=18" }
+}
